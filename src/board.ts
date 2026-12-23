@@ -14,7 +14,7 @@ const FRAMES: { at: number; rows: [string, number][] }[] = [
   { at: 2.01, rows: [['2023', 0.42], ['DUKE ENERGY', 1]] },
   { at: 2.43, rows: [['2026', 0.42], ['LUMIST LABS', 1]] },
   { at: 2.9, rows: [['STATUS', 0.42], ['UNLOCKED', 1]] },
-  { at: 3.9, rows: [['DOMINICK GIORDANO', 1], ['SOFTWARE ENGINEER', 0.42]] },
+  { at: 3.9, rows: [['DOMINICK GIORDANO', 1], ['FORWARD DEPLOYED ENGINEER', 0.42]] },
 ];
 const LOAD_START = 0.75;
 const LOAD_END = 2.85;
